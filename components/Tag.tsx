@@ -6,6 +6,7 @@ import type { ReactNode } from "react";
 export function Tag({
   children,
   delay,
+  variant = "default",
   className = "",
 }: {
   children: ReactNode;
@@ -13,11 +14,19 @@ export function Tag({
   // used for the hero's staggered entrance. Omitted for project tags,
   // which just ride in with the card's own Reveal instead.
   delay?: number;
+  // "solid" is the filled, primary-colour look for the one tag that should
+  // read as the headline (the hero's lead role); every other tag keeps the
+  // light tinted-outline look.
+  variant?: "default" | "solid";
   className?: string;
 }) {
+  const variantClasses =
+    variant === "solid"
+      ? "border-primary bg-primary text-primary-foreground"
+      : "border-primary/20 bg-primary/10 text-primary";
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-caption font-medium text-primary ${
+      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-caption font-medium ${variantClasses} ${
         delay !== undefined ? "animate-fade-in-up" : ""
       } ${className}`}
       style={delay !== undefined ? { animationDelay: `${delay}ms` } : undefined}

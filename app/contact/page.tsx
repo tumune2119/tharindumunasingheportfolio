@@ -25,7 +25,7 @@ export default function ContactPage() {
         <section className="rounded-2xl border border-foreground/10 bg-card p-6 md:p-8">
           <h2 className="text-h4">Tharindu Munasinghe</h2>
           <p className="text-body-sm mt-1 text-muted-foreground">
-            Senior UI/UX Engineer
+            Senior Product Designer
           </p>
 
           <dl className="mt-6 flex flex-col gap-4">

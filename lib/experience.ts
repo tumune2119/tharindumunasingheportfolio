@@ -25,7 +25,7 @@ export type EducationEntry = {
 // Work history, newest first.
 export const experience: ExperienceRole[] = [
   {
-    title: "Senior UI/UX Engineer",
+    title: "Senior UI/UX Engineer (Product Designer)",
     company: "Xyicon",
     location: "Colombo, Sri Lanka",
     period: "Mar 2025 – Aug 2026",
@@ -38,7 +38,7 @@ export const experience: ExperienceRole[] = [
     ],
   },
   {
-    title: "UI/UX Engineer",
+    title: "UI/UX Engineer (Product Designer)",
     company: "Xyicon",
     location: "Colombo, Sri Lanka",
     period: "Mar 2023 – Mar 2025",
@@ -49,7 +49,7 @@ export const experience: ExperienceRole[] = [
     ],
   },
   {
-    title: "Associate UI/UX Engineer",
+    title: "Associate UI/UX Engineer (Product Designer)",
     company: "Xyicon",
     location: "Colombo, Sri Lanka",
     period: "Dec 2021 – Mar 2023",
@@ -59,7 +59,7 @@ export const experience: ExperienceRole[] = [
     ],
   },
   {
-    title: "Trainee Associate UI/UX Engineer",
+    title: "Trainee Associate UI/UX Engineer (Product Designer)",
     company: "Xyicon",
     location: "Colombo, Sri Lanka",
     period: "Jun 2021 – Dec 2021",

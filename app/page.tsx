@@ -15,7 +15,7 @@ import { Tag } from "@/components/Tag";
 import { HERO_CIPHER_MESSAGE } from "@/lib/heroCipherMessage";
 import { SITE, SITE_URL } from "@/lib/site";
 
-const HOME_TITLE = "Tharindu Munasinghe · UI/UX Engineer & Product Designer";
+const HOME_TITLE = "Tharindu Munasinghe · Product Designer & UI/UX Engineer";
 
 export const metadata: Metadata = {
   title: { absolute: HOME_TITLE },
@@ -68,7 +68,7 @@ const personJsonLd = {
   ],
 };
 
-const roles = ["UI/UX Engineer", "Product Designer", "Front-end Engineer"];
+const roles = ["Product Designer", "UI/UX Engineer", "Front-end Engineer"];
 
 const heroImages = [
   "/hero/coding.png",
@@ -114,7 +114,11 @@ export default function Home() {
                   </h1>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {roles.map((role, index) => (
-                      <Tag key={role} delay={index * 100}>
+                      <Tag
+                        key={role}
+                        delay={index * 100}
+                        variant={index === 0 ? "solid" : "default"}
+                      >
                         {role}
                       </Tag>
                     ))}
@@ -129,7 +133,7 @@ export default function Home() {
                 <section className="flex flex-1 flex-col rounded-2xl border border-foreground/10 bg-card p-6 md:p-8">
                   <p className="text-body text-muted-foreground">
                     <span className="font-semibold text-primary">
-                      User Experience Designer and Engineer
+                      Product Designer
                     </span>{" "}
                     with an Interactive Media background and over{" "}
                     <span className="font-semibold text-primary">

@@ -56,7 +56,7 @@ export default async function Image() {
               color: OG_COLORS.primary,
             }}
           >
-            UI/UX Engineer · Product Designer · Front-end Engineer
+            Product Designer · UI/UX Engineer · Front-end Engineer
           </div>
           <div
             style={{

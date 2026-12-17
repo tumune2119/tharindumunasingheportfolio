@@ -544,7 +544,7 @@ function IntroHero() {
           </div>
         </div>
       </div>
-      <p className="intro-hero-title" aria-hidden="true">U.I. / U.X.</p>
+      <p className="intro-hero-title" aria-hidden="true">P.D. / U.X.</p>
       <p className="intro-hero-bar">Tharindu Munasinghe</p>
     </div>
   );
@@ -1157,7 +1157,7 @@ function CvWindow({
               <h2 className="text-h4">Tharindu Munasinghe</h2>
               <p className="text-primary">AKA: MuNe</p>
               <p className="text-muted-foreground">
-                Senior UI/UX Engineer · Product Designer · Design Systems &amp; Front-End Specialist
+                Senior Product Designer · UI/UX Engineer · Design Systems &amp; Front-End Specialist
               </p>
               <p className="mt-2">
                 <Redacted width="7ch" /> <Redacted width="9ch" /> <Redacted width="6ch" />
