@@ -43,3 +43,6 @@ next-env.d.ts
 
 # private local-only project documentation
 PROJECT_DOCUMENTATION.md
+
+# playwright-cli session artifacts
+/.playwright-cli/
